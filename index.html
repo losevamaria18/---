@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кондитерская — Сладкие моменты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. Навигационное меню -->
+    <header class="nav" role="banner">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">Кондитерская</a>
+            <button class="nav__toggle" type="button" aria-label="Открыть меню" id="navToggle">☰</button>
+            <nav role="navigation">
+                <ul class="nav__menu" id="navMenu">
+                    <li><a href="#banner" class="nav__link">Главная</a></li>
+                    <li><a href="#content-1" class="nav__link">О нас</a></li>
+                    <li><a href="#content-2" class="nav__link">Услуги</a></li>
+                    <li><a href="#form-section" class="nav__link">Заказать</a></li>
+                    <li><a href="#footer" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Секция с баннером -->
+    <section class="banner" id="banner" aria-labelledby="banner-title">
+        <div class="banner__content">
+            <p class="banner__overline">Ручная работа с 2017 года</p>
+            <h1 class="banner__title" id="banner-title">Сладкие моменты для вас</h1>
+            <p class="banner__text">Торты, пирожные и десерты из натуральных ингредиентов. Создаём неповторимый вкус для ваших праздников и будней.</p>
+            <a href="#form-section" class="banner__btn">Сделать заказ</a>
+        </div>
+    </section>
+
+    <!-- 3. Секция с контентом 1 -->
+    <section class="content-1" id="content-1" aria-labelledby="content-1-title">
+        <div class="content-1__grid">
+            <div class="content-1__image">
+                <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=600&h=450&fit=crop" alt="Разнообразные десерты в кондитерской" width="600" height="450" loading="lazy">
+            </div>
+            <div class="content-1__body">
+                <h2 id="content-1-title">Почему выбирают нас</h2>
+                <p>Мы — небольшая кондитерская с большим сердцем. Каждый десерт готовится вручную с любовью и вниманием к деталям. Мы используем только качественные продукты и не добавляем искусственные усилители вкуса.</p>
+                <ul class="content-1__list">
+                    <li>Свежие ингредиенты каждый день</li>
+                    <li>Индивидуальный подход к заказам</li>
+                    <li>Торты и капкейки на любой праздник</li>
+                    <li>Доставка по городу</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Секция с контентом 2 -->
+    <section class="content-2" id="content-2" aria-labelledby="content-2-title">
+        <div class="content-2__inner">
+            <h2 class="content-2__title" id="content-2-title">Наши услуги</h2>
+            <div class="content-2__cards">
+                <article class="content-2__card">
+                    <div class="content-2__card-icon">🍰</div>
+                    <h3>Торты на заказ</h3>
+                    <p>Юбилеи, свадьбы, детские праздники — создадим торт вашей мечты по вашему эскизу и пожеланиям.</p>
+                </article>
+                <article class="content-2__card">
+                    <div class="content-2__card-icon">🧁</div>
+                    <h3>Капкейки и макарон</h3>
+                    <p>Небольшие порции для фуршетов и подарков. Широкий выбор начинок и оформления.</p>
+                </article>
+                <article class="content-2__card">
+                    <div class="content-2__card-icon">☕</div>
+                    <h3>Десерты в кафе</h3>
+                    <p>Приходите к нам выпить кофе и попробовать свежую выпечку и сезонные десерты.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Секция с формой -->
+    <section class="form-section" id="form-section" aria-labelledby="form-title">
+        <div class="form-section__wrap">
+            <h2 class="form-section__title" id="form-title">Оставить заявку</h2>
+            <p class="form-section__text">Расскажите, какой десерт вам нужен и на какую дату. Мы свяжемся с вами в течение дня.</p>
+            <form class="form" action="#" method="post" aria-label="Форма заказа">
+                <div class="form__group">
+                    <label for="name" class="form__label">Ваше имя</label>
+                    <input type="text" id="name" name="name" class="form__input" required placeholder="Иван Иванов" autocomplete="name">
+                </div>
+                <div class="form__group">
+                    <label for="email" class="form__label">Email</label>
+                    <input type="email" id="email" name="email" class="form__input" required placeholder="ivan@example.com" autocomplete="email">
+                </div>
+                <div class="form__group">
+                    <label for="phone" class="form__label">Телефон</label>
+                    <input type="tel" id="phone" name="phone" class="form__input" placeholder="+375 (29) 123-45-67" autocomplete="tel">
+                </div>
+                <div class="form__group">
+    <label for="guests" class="form__label">Количество гостей</label>
+    <input
+        type="number"
+        id="guests"
+        name="guests"
+        class="form__input"
+        min="1"
+        placeholder="Например, 10">
+</div>
+                <div class="form__group">
+                    <label for="message" class="form__label">Опишите заказ</label>
+                    <textarea id="message" name="message" class="form__textarea" placeholder="Торт на 20 человек, дата: 15 марта, предпочтения по вкусу..."></textarea>
+                </div>
+                <button type="submit" class="form__submit">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. Подвал -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="footer__inner">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__brand">Кондитерская</div>
+                    <p class="footer__desc">Создаём сладкие моменты с 2017 года. Торты, пирожные и радость в каждой крошке.</p>
+                </div>
+                <div>
+                    <h3 class="footer__heading">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="#banner">Главная</a></li>
+                        <li><a href="#content-1">О нас</a></li>
+                        <li><a href="#content-2">Услуги</a></li>
+                        <li><a href="#form-section">Заказать</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__heading">Контакты</h3>
+                    <ul class="footer__links">
+                        <li>ул. Сладкая, 15</li>
+                        <li>+375 (29) 123-45-67</li>
+                        <li>hello@konditerskaya.by</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                © 2026 Кондитерская. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
